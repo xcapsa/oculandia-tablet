@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-11-28T00:41:40+0100",
- "aggiornato": "28 nov · 00:41",
+ "generato": "2026-11-28T17:23:13+0100",
+ "aggiornato": "28 nov · 17:23",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -191,6 +191,18 @@
  ],
  "news": [
   {
+   "id": "offerte-black-friday-2eee7",
+   "titolo": "Offerte Black Friday su cinturini per Quest 3 e Quest 3S",
+   "data": "28 nov",
+   "cat": "Hardware",
+   "riga": "Road to VR segnala le offerte del Black Friday sui cinturini più apprezzati per Quest 3 e Quest 3S. A chi usa ancora il cinturino…",
+   "testo": "Road to VR segnala le offerte del Black Friday sui cinturini più apprezzati per Quest 3 e Quest 3S. A chi usa ancora il cinturino standard, la fonte consiglia di passare a un modello migliorato per Quest 3 e Quest 3S. Il KIWI design K4 Head Strap senza batteria è scontato del 20% e costa 32 dollari. Il BOBOVR S3 Pro con batteria è scontato del 23% e costa 70 dollari.",
+   "link": "https://oculandiavr.it/n/offerte-black-friday-2eee7",
+   "link_corto": "oculandiavr.it/n/offerte-black-friday-2eee7",
+   "img": 3,
+   "img_v": "54fbaf01"
+  },
+  {
    "id": "virtual-desktop-aggiunge-81cc4",
    "titolo": "Virtual Desktop aggiunge Terrace e rimuove il workaround per Quest 3 e 3S",
    "data": "25 nov",
@@ -297,18 +309,6 @@
    "link_corto": "oculandiavr.it/n/fighting-moore-tornato-bfcd9",
    "img": 2,
    "img_v": "3bdd86bc"
-  },
-  {
-   "id": "mod-vr-metal-1af8a",
-   "titolo": "La mod VR di Metal Gear Solid 4 introduce ricariche manuali nella versione 0.3.0",
-   "data": "21 nov",
-   "cat": "Software",
-   "riga": "La mod della community per la versione PC di Metal Gear Solid 4 rende l’esperienza in VR più fisica. La versione 0.3.0 introduce ricariche…",
-   "testo": "La mod della community per la versione PC di Metal Gear Solid 4 rende l’esperienza in VR più fisica. La versione 0.3.0 introduce ricariche manuali della pistola e pugni in prima persona. Aggiorna anche il progetto per renderlo compatibile con una build più recente del gioco su Steam. MGS4-PCVR, creato da Shiffo0, è un progetto non ufficiale e richiede una copia di Steam del gioco acquistata separatamente. Secondo…",
-   "link": "https://oculandiavr.it/n/mod-vr-metal-1af8a",
-   "link_corto": "oculandiavr.it/n/mod-vr-metal-1af8a",
-   "img": 3,
-   "img_v": "2017a832"
   }
  ]
 }
