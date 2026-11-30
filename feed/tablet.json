@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-11-30T03:38:29+0100",
- "aggiornato": "30 nov · 03:38",
+ "generato": "2026-11-30T14:22:33+0100",
+ "aggiornato": "30 nov · 14:22",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -191,6 +191,30 @@
  ],
  "news": [
   {
+   "id": "inscryption-mod-vr-8b2d0",
+   "titolo": "Inscryption: una mod VR amatoriale porta il primo atto al tavolo",
+   "data": "30 nov",
+   "cat": "Giochi",
+   "riga": "Una mod VR amatoriale per PC porta i giocatori al tavolo di Inscryption, dove possono interagire manualmente con carte e oggetti nel primo…",
+   "testo": "Una mod VR amatoriale per PC porta i giocatori al tavolo di Inscryption, dove possono interagire manualmente con carte e oggetti nel primo atto e nella modalità Kaycee’s Mod. Non si tratta di un’edizione VR ufficiale. Per usare la mod servono la versione Windows del gioco originale, SteamVR e un visore PC VR compatibile. Stoniac afferma di aver sviluppato la mod su Steam Frame. Molte funzioni non sono ancora state…",
+   "link": "https://oculandiavr.it/n/inscryption-mod-vr-8b2d0",
+   "link_corto": "oculandiavr.it/n/inscryption-mod-vr-8b2d0",
+   "img": 2,
+   "img_v": "db040323"
+  },
+  {
+   "id": "dreamport-potrebbe-porta-8fa71",
+   "titolo": "Dreamport potrebbe portare giochi PC nella VR sociale dal 17 dicembre",
+   "data": "30 nov",
+   "cat": "Giochi",
+   "riga": "Somnium prevede di lanciare Dreamport il 17 dicembre. La funzione dovrebbe permettere ai creator di collegare giochi al suo mondo…",
+   "testo": "Somnium prevede di lanciare Dreamport il 17 dicembre. La funzione dovrebbe permettere ai creator di collegare giochi al suo mondo virtuale, con avatar e strumenti di comunicazione. Per giocare bisognerà possedere i giochi. Somnium afferma che le integrazioni useranno i file installati in locale e non copie ospitate sui suoi server. Non è detto che tutti i giochi funzionino. Prima di acquistare un titolo…",
+   "link": "https://oculandiavr.it/n/dreamport-potrebbe-porta-8fa71",
+   "link_corto": "oculandiavr.it/n/dreamport-potrebbe-porta-8fa71",
+   "img": 10,
+   "img_v": "f2bb75ba"
+  },
+  {
    "id": "offerte-black-friday-2eee7",
    "titolo": "Offerte Black Friday su cinturini per Quest 3 e Quest 3S",
    "data": "28 nov",
@@ -285,30 +309,6 @@
    "link_corto": "oculandiavr.it/n/dneg-collabora-meta-20063",
    "img": 1,
    "img_v": "3410b0ef"
-  },
-  {
-   "id": "meta-testa-alcuni-fd2b9",
-   "titolo": "Meta testa su alcuni Quest un Navigator semplificato",
-   "data": "22 nov",
-   "cat": "Hardware",
-   "riga": "Meta sta provando un Navigator semplificato con un gruppo ristretto di utenti. Alcuni menu dei visori Quest potrebbero quindi avere un…",
-   "testo": "Meta sta provando un Navigator semplificato con un gruppo ristretto di utenti. Alcuni menu dei visori Quest potrebbero quindi avere un aspetto diverso. Nei controlli rapidi, un pulsante VR consente di passare dall’ambiente virtuale alla visione di quello reale attraverso le fotocamere. Nel test, People si trova nell’app Chats, l’avatar è nella sezione Profilo delle Impostazioni e Meta Horizon+ diventa un’app…",
-   "link": "https://oculandiavr.it/n/meta-testa-alcuni-fd2b9",
-   "link_corto": "oculandiavr.it/n/meta-testa-alcuni-fd2b9",
-   "img": 10,
-   "img_v": "04596f1b"
-  },
-  {
-   "id": "fighting-moore-tornato-bfcd9",
-   "titolo": "Fighting Moore è tornato gratis su Steam: su Quest serve un PC VR",
-   "data": "22 nov",
-   "cat": "Hardware",
-   "riga": "Fighting Moore è tornato su Steam completamente rimasterizzato e gratuito: è un gioco d’azione VR per giocatore singolo, con controlli di…",
-   "testo": "Fighting Moore è tornato su Steam completamente rimasterizzato e gratuito: è un gioco d’azione VR per giocatore singolo, con controlli di movimento. Si può giocare con i visori Meta Quest tramite Link, Air Link o Virtual Desktop, ma serve comunque un computer pronto per la realtà virtuale. Non è un download standalone per Quest. La scheda indica cinque capitoli e undici tipi di nemici. Sono disponibili le…",
-   "link": "https://oculandiavr.it/n/fighting-moore-tornato-bfcd9",
-   "link_corto": "oculandiavr.it/n/fighting-moore-tornato-bfcd9",
-   "img": 2,
-   "img_v": "3bdd86bc"
   }
  ]
 }
