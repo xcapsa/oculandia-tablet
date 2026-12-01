@@ -1,28 +1,13 @@
 {
  "v": 1,
- "generato": "2026-12-01T05:09:12+0100",
- "aggiornato": "1 dic · 05:09",
+ "generato": "2026-12-02T00:02:34+0100",
+ "aggiornato": "2 dic · 00:02",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
   "news": 10
  },
  "eventi": [
-  {
-   "id": "aspettando-doomsday-endgame-extra-20261201",
-   "titolo": "Avengers: Endgame Extra",
-   "quando": "mar 1 dic · 20:15",
-   "giorno": "2026-12-01",
-   "ora": "20:15",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "",
-   "in_corso": true,
-   "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-endgame-extra-20261201",
-   "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-endgame-extra-20261201",
-   "img": 10,
-   "img_v": "52d27d7b"
-  },
   {
    "id": "aspettando-doomsday-x-men-20261202",
    "titolo": "X-Men: Giorni di un futuro passato",
@@ -32,7 +17,7 @@
    "tipo": "Film",
    "dove": "Bigscreen",
    "testo": "",
-   "in_corso": false,
+   "in_corso": true,
    "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-x-men-20261202",
    "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-x-men-20261202",
    "img": 12,
@@ -186,6 +171,21 @@
    "link": "https://oculandiavr.it/events?tipo=film",
    "link_corto": "oculandiavr.it/events?tipo=film",
    "img": 11,
+   "img_v": "c709ef7b"
+  },
+  {
+   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20261221",
+   "titolo": "Anime Night",
+   "quando": "lun 21 dic · 21:00",
+   "giorno": "2026-12-21",
+   "ora": "21:00",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "in_corso": false,
+   "link": "https://oculandiavr.it/events?tipo=film",
+   "link_corto": "oculandiavr.it/events?tipo=film",
+   "img": 10,
    "img_v": "c709ef7b"
   }
  ],
