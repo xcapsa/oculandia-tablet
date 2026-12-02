@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-02T00:02:34+0100",
- "aggiornato": "2 dic · 00:02",
+ "generato": "2026-12-02T19:08:30+0100",
+ "aggiornato": "2 dic · 19:08",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -191,6 +191,18 @@
  ],
  "news": [
   {
+   "id": "synth-riders-dipendenti-2e0b5",
+   "titolo": "Synth Riders: dipendenti di Kluge Interactive riferiscono licenziamenti",
+   "data": "2 dic",
+   "cat": "Giochi",
+   "riga": "Dipendenti di Kluge Interactive, sviluppatrice del gioco ritmico VR Synth Riders, hanno riferito su Discord e LinkedIn di essere stati…",
+   "testo": "Dipendenti di Kluge Interactive, sviluppatrice del gioco ritmico VR Synth Riders, hanno riferito su Discord e LinkedIn di essere stati licenziati. Un membro della community di Synth Riders ha segnalato che diversi mappatori e sviluppatori del gioco sono stati licenziati nell’ultima settimana. Steven Arguijo, Lead Mapper del gioco, ha scritto sul Discord della community di modding di essere stato licenziato da…",
+   "link": "https://oculandiavr.it/n/synth-riders-dipendenti-2e0b5",
+   "link_corto": "oculandiavr.it/n/synth-riders-dipendenti-2e0b5",
+   "img": 8,
+   "img_v": "43f107cf"
+  },
+  {
    "id": "cyber-monday-offerte-6bf2c",
    "titolo": "Cyber Monday: offerte VR su visori, occhiali e giochi",
    "data": "30 nov",
@@ -297,18 +309,6 @@
    "link_corto": "oculandiavr.it/n/black-white-vr-a3156",
    "img": 7,
    "img_v": "5e8c2ea6"
-  },
-  {
-   "id": "heavy-rain-mod-a2012",
-   "titolo": "Heavy Rain: mod VR non ufficiale in prima persona, ancora in test",
-   "data": "23 nov",
-   "cat": "Hardware",
-   "riga": "Heavy Rain ha una mod VR gratuita e non ufficiale per PC, con visuale opzionale in prima persona e mani controllate dal movimento. Non è…",
-   "testo": "Heavy Rain ha una mod VR gratuita e non ufficiale per PC, con visuale opzionale in prima persona e mani controllate dal movimento. Non è una versione autonoma per Quest. Il progetto è ancora in fase di test e il creatore avverte che alcune funzioni richiedono altro lavoro. Il modder adore11s ha pubblicato la prima versione per i test il 20 novembre e la versione 1.2 il 22 novembre. Secondo le istruzioni del…",
-   "link": "https://oculandiavr.it/n/heavy-rain-mod-a2012",
-   "link_corto": "oculandiavr.it/n/heavy-rain-mod-a2012",
-   "img": 8,
-   "img_v": "3a76bc70"
   }
  ]
 }
