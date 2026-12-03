@@ -1,28 +1,13 @@
 {
  "v": 1,
- "generato": "2026-12-02T19:08:30+0100",
- "aggiornato": "2 dic · 19:08",
+ "generato": "2026-12-03T20:55:26+0100",
+ "aggiornato": "3 dic · 20:55",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
   "news": 10
  },
  "eventi": [
-  {
-   "id": "aspettando-doomsday-x-men-20261202",
-   "titolo": "X-Men: Giorni di un futuro passato",
-   "quando": "mer 2 dic · 20:45",
-   "giorno": "2026-12-02",
-   "ora": "20:45",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "",
-   "in_corso": true,
-   "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-x-men-20261202",
-   "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-x-men-20261202",
-   "img": 12,
-   "img_v": "56c79273"
-  },
   {
    "id": "aspettando-doomsday-deadpool-wolverine-20261203",
    "titolo": "Deadpool & Wolverine",
@@ -32,7 +17,7 @@
    "tipo": "Film",
    "dove": "Bigscreen",
    "testo": "",
-   "in_corso": false,
+   "in_corso": true,
    "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-deadpool-wolverine-20261203",
    "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-deadpool-wolverine-20261203",
    "img": 8,
@@ -187,9 +172,36 @@
    "link_corto": "oculandiavr.it/events?tipo=film",
    "img": 10,
    "img_v": "c709ef7b"
+  },
+  {
+   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20261228",
+   "titolo": "Anime Night",
+   "quando": "lun 28 dic · 21:00",
+   "giorno": "2026-12-28",
+   "ora": "21:00",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "in_corso": false,
+   "link": "https://oculandiavr.it/events?tipo=film",
+   "link_corto": "oculandiavr.it/events?tipo=film",
+   "img": 12,
+   "img_v": "c709ef7b"
   }
  ],
  "news": [
+  {
+   "id": "quest-2-2026-5948b",
+   "titolo": "Quest 2 nel 2026: conviene sotto i 100 $ per giocare in VR?",
+   "data": "3 dic",
+   "cat": "Hardware",
+   "riga": "Road to VR consiglia Quest 2 con almeno 128 GB, se si trova a meno di 100 $. Secondo la fonte, nel 2026 Quest 2 può ancora eseguire il 99%…",
+   "testo": "Road to VR consiglia Quest 2 con almeno 128 GB, se si trova a meno di 100 $. Secondo la fonte, nel 2026 Quest 2 può ancora eseguire il 99% dei contenuti della libreria Quest. Anche se è fuori produzione, Meta continuerà ad aggiornare Quest 2 fino all’inizio del 2027. Se Quest 2 non si trova sotto i 100 $, la fonte consiglia di acquistare Quest 3S o Quest 3.",
+   "link": "https://oculandiavr.it/n/quest-2-2026-5948b",
+   "link_corto": "oculandiavr.it/n/quest-2-2026-5948b",
+   "img": 7,
+   "img_v": "244c4a8c"
+  },
   {
    "id": "synth-riders-dipendenti-2e0b5",
    "titolo": "Synth Riders: dipendenti di Kluge Interactive riferiscono licenziamenti",
@@ -297,18 +309,6 @@
    "link_corto": "oculandiavr.it/n/walkabout-mini-golf-7ffa0",
    "img": 6,
    "img_v": "386a0f89"
-  },
-  {
-   "id": "black-white-vr-a3156",
-   "titolo": "Black & White VR Mod aggiunge un libro degli incantesimi in alpha",
-   "data": "23 nov",
-   "cat": "Software",
-   "riga": "La mod gratuita Black & White VR Mod aggiunge un libro degli incantesimi sopra la mano virtuale nel gioco di Lionhead del 2001…",
-   "testo": "La mod gratuita Black & White VR Mod aggiunge un libro degli incantesimi sopra la mano virtuale nel gioco di Lionhead del 2001. L’aggiornamento del 21 novembre introduce una modalità di volo e cambia il modo di lanciare gli oggetti. La versione 1.3.0 è la terza alpha pubblica del progetto, ancora in lavorazione. Lo sviluppatore dice di aver testato la versione 1.3 con Meta Quest 3 tramite Virtual Desktop. Altri…",
-   "link": "https://oculandiavr.it/n/black-white-vr-a3156",
-   "link_corto": "oculandiavr.it/n/black-white-vr-a3156",
-   "img": 7,
-   "img_v": "5e8c2ea6"
   }
  ]
 }
