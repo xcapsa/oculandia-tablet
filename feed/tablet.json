@@ -1,28 +1,13 @@
 {
  "v": 1,
- "generato": "2026-12-03T20:55:26+0100",
- "aggiornato": "3 dic · 20:55",
+ "generato": "2026-12-04T11:13:44+0100",
+ "aggiornato": "4 dic · 11:13",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
   "news": 10
  },
  "eventi": [
-  {
-   "id": "aspettando-doomsday-deadpool-wolverine-20261203",
-   "titolo": "Deadpool & Wolverine",
-   "quando": "gio 3 dic · 20:45",
-   "giorno": "2026-12-03",
-   "ora": "20:45",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "",
-   "in_corso": true,
-   "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-deadpool-wolverine-20261203",
-   "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-deadpool-wolverine-20261203",
-   "img": 8,
-   "img_v": "d42f8b04"
-  },
   {
    "id": "sports-2026-serie-a-bologna-roma-e02f552f",
    "titolo": "Bologna – Roma",
@@ -32,7 +17,7 @@
    "tipo": "Sport",
    "dove": "Bigscreen",
    "testo": "Serie A. Calendario Oculandia su Bigscreen.",
-   "in_corso": false,
+   "in_corso": true,
    "link": "https://oculandiavr.it/evento?id=sports-2026-serie-a-bologna-roma-e02f552f",
    "link_corto": "oculandiavr.it/evento?id=sports-2026-serie-a-bologna-roma-e02f552f",
    "img": 1,
@@ -82,21 +67,6 @@
    "link_corto": "oculandiavr.it/evento?id=sports-2026-serie-a-napoli-lecce-c359cffa",
    "img": 7,
    "img_v": "516fd43b"
-  },
-  {
-   "id": "sports-2026-f1-united-arab-emirates-race-6885ee8d",
-   "titolo": "Formula 1 · GP Abu Dhabi · Gara",
-   "quando": "dom 6 dic · 14:00",
-   "giorno": "2026-12-06",
-   "ora": "14:00",
-   "tipo": "Sport",
-   "dove": "Bigscreen",
-   "testo": "Gara di Formula 1, Yas Marina Circuit. Calendario Oculandia su Bigscreen.",
-   "in_corso": false,
-   "link": "https://oculandiavr.it/evento?id=sports-2026-f1-united-arab-emirates-race-6885ee8d",
-   "link_corto": "oculandiavr.it/evento?id=sports-2026-f1-united-arab-emirates-race-6885ee8d",
-   "img": 2,
-   "img_v": "7b86a22b"
   },
   {
    "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20261207",
@@ -187,9 +157,51 @@
    "link_corto": "oculandiavr.it/events?tipo=film",
    "img": 12,
    "img_v": "c709ef7b"
+  },
+  {
+   "id": "atlasgate-contractors-2027-01",
+   "titolo": "Contractors",
+   "quando": "lun 18 gen – 31 gen",
+   "giorno": "2027-01-18",
+   "ora": "",
+   "tipo": "Torneo",
+   "dove": "Squadre",
+   "testo": "Torneo della stagione AtlasGate 2026–2027, in collaborazione con Oculandia.",
+   "in_corso": false,
+   "link": "https://discord.gg/MNbn9usjm9",
+   "link_corto": "discord.gg/MNbn9usjm9",
+   "img": 2,
+   "img_v": "da644910"
+  },
+  {
+   "id": "atlasgate-thrill-of-the-fight-2-2027-01",
+   "titolo": "The Thrill of the Fight 2",
+   "quando": "lun 18 gen – 31 gen",
+   "giorno": "2027-01-18",
+   "ora": "",
+   "tipo": "Torneo",
+   "dove": "Individuale",
+   "testo": "Torneo della stagione AtlasGate 2026–2027, in collaborazione con Oculandia.",
+   "in_corso": false,
+   "link": "https://discord.gg/MNbn9usjm9",
+   "link_corto": "discord.gg/MNbn9usjm9",
+   "img": 8,
+   "img_v": "f3a05ba9"
   }
  ],
  "news": [
+  {
+   "id": "real-vr-fishing-8787a",
+   "titolo": "Real VR Fishing: il DLC Polar Opposites arriva il 10 dicembre",
+   "data": "4 dic",
+   "cat": "Giochi",
+   "riga": "Il DLC finale di Real VR Fishing per il 2026 aggiunge sei località, tra cui scenari invernali in Norvegia e Islanda e ambientazioni estive…",
+   "testo": "Il DLC finale di Real VR Fishing per il 2026 aggiunge sei località, tra cui scenari invernali in Norvegia e Islanda e ambientazioni estive in Nuova Zelanda, oltre a venti nuove specie di pesci. Le nuove località sono Sandbotnen Bay, Jökulsárlón Lagoon e Sjøgata in Norvegia e Islanda, oltre ad Akaroa Harbour, Lake Tekapo e Moeraki Boulders in Nuova Zelanda. Tra le venti nuove specie ci sono quattro squali, compreso…",
+   "link": "https://oculandiavr.it/n/real-vr-fishing-8787a",
+   "link_corto": "oculandiavr.it/n/real-vr-fishing-8787a",
+   "img": 6,
+   "img_v": "84e1621f"
+  },
   {
    "id": "quest-2-2026-5948b",
    "titolo": "Quest 2 nel 2026: conviene sotto i 100 $ per giocare in VR?",
@@ -297,18 +309,6 @@
    "link_corto": "oculandiavr.it/n/phasmophobia-corregge-in-5867d",
    "img": 5,
    "img_v": "0c9519a1"
-  },
-  {
-   "id": "walkabout-mini-golf-7ffa0",
-   "titolo": "Walkabout Mini Golf: Valhalla Splash arriva il 3 dicembre",
-   "data": "24 nov",
-   "cat": "Hardware",
-   "riga": "Il DLC Valhalla Splash, ultimo percorso dell’anno per Walkabout Mini Golf, sarà disponibile sulle piattaforme supportate il 3 dicembre…",
-   "testo": "Il DLC Valhalla Splash, ultimo percorso dell’anno per Walkabout Mini Golf, sarà disponibile sulle piattaforme supportate il 3 dicembre. Valhalla Splash arriverà il 3 dicembre su Quest, PC VR, Galaxy XR e PlayStation VR2. Mighty Coconut ha annunciato che Escape from Planet Xylodon, uscito a ottobre, sarà l’ultimo nuovo percorso pubblicato per i visori PICO. I percorsi fino a Escape from Planet Xylodon resteranno…",
-   "link": "https://oculandiavr.it/n/walkabout-mini-golf-7ffa0",
-   "link_corto": "oculandiavr.it/n/walkabout-mini-golf-7ffa0",
-   "img": 6,
-   "img_v": "386a0f89"
   }
  ]
 }
