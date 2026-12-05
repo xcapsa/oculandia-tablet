@@ -1,28 +1,13 @@
 {
  "v": 1,
- "generato": "2026-12-04T11:13:44+0100",
- "aggiornato": "4 dic · 11:13",
+ "generato": "2026-12-05T03:01:59+0100",
+ "aggiornato": "5 dic · 03:01",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
   "news": 10
  },
  "eventi": [
-  {
-   "id": "sports-2026-serie-a-bologna-roma-e02f552f",
-   "titolo": "Bologna – Roma",
-   "quando": "ven 4 dic · 20:45",
-   "giorno": "2026-12-04",
-   "ora": "20:45",
-   "tipo": "Sport",
-   "dove": "Bigscreen",
-   "testo": "Serie A. Calendario Oculandia su Bigscreen.",
-   "in_corso": true,
-   "link": "https://oculandiavr.it/evento?id=sports-2026-serie-a-bologna-roma-e02f552f",
-   "link_corto": "oculandiavr.it/evento?id=sports-2026-serie-a-bologna-roma-e02f552f",
-   "img": 1,
-   "img_v": "94cea209"
-  },
   {
    "id": "sports-2026-f1-united-arab-emirates-qualifying-0c7357df",
    "titolo": "Formula 1 · GP Abu Dhabi · Qualifiche",
@@ -32,7 +17,7 @@
    "tipo": "Sport",
    "dove": "Bigscreen",
    "testo": "Qualifiche di Formula 1, Yas Marina Circuit. Calendario Oculandia su Bigscreen.",
-   "in_corso": false,
+   "in_corso": true,
    "link": "https://oculandiavr.it/evento?id=sports-2026-f1-united-arab-emirates-qualifying-0c7357df",
    "link_corto": "oculandiavr.it/evento?id=sports-2026-f1-united-arab-emirates-qualifying-0c7357df",
    "img": 5,
@@ -47,7 +32,7 @@
    "tipo": "Sport",
    "dove": "Bigscreen",
    "testo": "Serie A. Calendario Oculandia su Bigscreen.",
-   "in_corso": false,
+   "in_corso": true,
    "link": "https://oculandiavr.it/evento?id=sports-2026-serie-a-frosinone-inter-118e8152",
    "link_corto": "oculandiavr.it/evento?id=sports-2026-serie-a-frosinone-inter-118e8152",
    "img": 6,
@@ -62,11 +47,26 @@
    "tipo": "Sport",
    "dove": "Bigscreen",
    "testo": "Serie A. Calendario Oculandia su Bigscreen.",
-   "in_corso": false,
+   "in_corso": true,
    "link": "https://oculandiavr.it/evento?id=sports-2026-serie-a-napoli-lecce-c359cffa",
    "link_corto": "oculandiavr.it/evento?id=sports-2026-serie-a-napoli-lecce-c359cffa",
    "img": 7,
    "img_v": "516fd43b"
+  },
+  {
+   "id": "sports-2026-f1-united-arab-emirates-race-6885ee8d",
+   "titolo": "Formula 1 · GP Abu Dhabi · Gara",
+   "quando": "dom 6 dic · 14:00",
+   "giorno": "2026-12-06",
+   "ora": "14:00",
+   "tipo": "Sport",
+   "dove": "Bigscreen",
+   "testo": "Gara di Formula 1, Yas Marina Circuit. Calendario Oculandia su Bigscreen.",
+   "in_corso": false,
+   "link": "https://oculandiavr.it/evento?id=sports-2026-f1-united-arab-emirates-race-6885ee8d",
+   "link_corto": "oculandiavr.it/evento?id=sports-2026-f1-united-arab-emirates-race-6885ee8d",
+   "img": 1,
+   "img_v": "7b86a22b"
   },
   {
    "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20261207",
