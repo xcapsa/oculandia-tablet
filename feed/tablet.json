@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-06T01:54:25+0100",
- "aggiornato": "6 dic · 01:54",
+ "generato": "2026-12-06T18:48:18+0100",
+ "aggiornato": "6 dic · 18:48",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -129,6 +129,21 @@
    "img_v": "48f0fc99"
   },
   {
+   "id": "aspettando-doomsday-thunderbolts-20261212",
+   "titolo": "Thunderbolts*",
+   "quando": "sab 12 dic · 20:45",
+   "giorno": "2026-12-12",
+   "ora": "20:45",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "",
+   "in_corso": false,
+   "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-thunderbolts-20261212",
+   "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-thunderbolts-20261212",
+   "img": 10,
+   "img_v": "c561fa34"
+  },
+  {
    "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20261214",
    "titolo": "Anime Night",
    "quando": "lun 14 dic · 21:00",
@@ -141,21 +156,6 @@
    "link": "https://oculandiavr.it/events?tipo=film",
    "link_corto": "oculandiavr.it/events?tipo=film",
    "img": 11,
-   "img_v": "c709ef7b"
-  },
-  {
-   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20261221",
-   "titolo": "Anime Night",
-   "quando": "lun 21 dic · 21:00",
-   "giorno": "2026-12-21",
-   "ora": "21:00",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
-   "in_corso": false,
-   "link": "https://oculandiavr.it/events?tipo=film",
-   "link_corto": "oculandiavr.it/events?tipo=film",
-   "img": 10,
    "img_v": "c709ef7b"
   },
   {
