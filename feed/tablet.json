@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-07T01:06:03+0100",
- "aggiornato": "7 dic · 01:06",
+ "generato": "2026-12-07T22:45:02+0100",
+ "aggiornato": "7 dic · 22:45",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -191,6 +191,18 @@
  ],
  "news": [
   {
+   "id": "drifters-blackout-crew-4ca68",
+   "titolo": "Drifters: Blackout Crew arriva in Accesso anticipato il 14 gennaio",
+   "data": "7 dic",
+   "cat": "Giochi",
+   "riga": "In Drifters: Blackout Crew, fino a quattro giocatori lasciano la nave madre per sottrarre energia a un tempio alieno e riportarla a bordo…",
+   "testo": "In Drifters: Blackout Crew, fino a quattro giocatori lasciano la nave madre per sottrarre energia a un tempio alieno e riportarla a bordo. Salmi Games ha fissato al 14 gennaio 2027 il lancio in Accesso anticipato dello sparatutto a estrazione VR su Quest e SteamVR. Il 4 dicembre lo studio ha annunciato un playtest pubblico su Steam articolato in due weekend; il primo è iniziato venerdì scorso. Se muori durante una…",
+   "link": "https://oculandiavr.it/n/drifters-blackout-crew-4ca68",
+   "link_corto": "oculandiavr.it/n/drifters-blackout-crew-4ca68",
+   "img": 5,
+   "img_v": "8858da70"
+  },
+  {
    "id": "real-vr-fishing-8787a",
    "titolo": "Real VR Fishing: il DLC Polar Opposites arriva il 10 dicembre",
    "data": "4 dic",
@@ -297,18 +309,6 @@
    "link_corto": "oculandiavr.it/n/virtual-desktop-aggiunge-81cc4",
    "img": 4,
    "img_v": "eeb638fe"
-  },
-  {
-   "id": "phasmophobia-corregge-in-5867d",
-   "titolo": "Phasmophobia corregge interazioni VR e aggiunge un preset per Steam Deck",
-   "data": "25 nov",
-   "cat": "Software",
-   "riga": "L’aggiornamento gratuito Resonance di Phasmophobia è uscito il 24 novembre: aggiunge un preset grafico per Steam Deck, nuove attrezzature…",
-   "testo": "L’aggiornamento gratuito Resonance di Phasmophobia è uscito il 24 novembre: aggiunge un preset grafico per Steam Deck, nuove attrezzature per la caccia ai fantasmi e il passaggio a Unity 6. L’aggiornamento include anche correzioni per chi gioca in VR. Le note elencano una correzione per le fotocamere, che non si potevano usare in VR mentre si teneva un altro oggetto nella mano destra. Le note correggono anche aree…",
-   "link": "https://oculandiavr.it/n/phasmophobia-corregge-in-5867d",
-   "link_corto": "oculandiavr.it/n/phasmophobia-corregge-in-5867d",
-   "img": 5,
-   "img_v": "0c9519a1"
   }
  ]
 }
