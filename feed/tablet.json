@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-08T08:35:14+0100",
- "aggiornato": "8 dic · 08:35",
+ "generato": "2026-12-08T20:45:32+0100",
+ "aggiornato": "8 dic · 20:45",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -191,6 +191,18 @@
  ],
  "news": [
   {
+   "id": "steamvr-2-19-677ed",
+   "titolo": "SteamVR 2.19 migliora lo streaming VR e aggiunge il chroma key",
+   "data": "8 dic",
+   "cat": "Software",
+   "riga": "Valve ha migliorato SteamVR e Steam Link: lo streaming offre una qualità visiva superiore e il chroma key permette di vedere l’ambiente…",
+   "testo": "Valve ha migliorato SteamVR e Steam Link: lo streaming offre una qualità visiva superiore e il chroma key permette di vedere l’ambiente reale attraverso le fotocamere del visore. Con SteamVR 2.19, Valve aumenta la risoluzione di rendering predefinita consigliata per le applicazioni PC VR trasmesse in streaming: la scala di rendering è 1,5, con una risoluzione pari a 1,4 volte quella del pannello del visore. Valve…",
+   "link": "https://oculandiavr.it/n/steamvr-2-19-677ed",
+   "link_corto": "oculandiavr.it/n/steamvr-2-19-677ed",
+   "img": 4,
+   "img_v": "d228b883"
+  },
+  {
    "id": "drifters-blackout-crew-4ca68",
    "titolo": "Drifters: Blackout Crew arriva in Accesso anticipato il 14 gennaio",
    "data": "7 dic",
@@ -297,18 +309,6 @@
    "link_corto": "oculandiavr.it/n/offerte-black-friday-2eee7",
    "img": 3,
    "img_v": "54fbaf01"
-  },
-  {
-   "id": "virtual-desktop-aggiunge-81cc4",
-   "titolo": "Virtual Desktop aggiunge Terrace e rimuove il workaround per Quest 3 e 3S",
-   "data": "25 nov",
-   "cat": "Hardware",
-   "riga": "L’ultimo aggiornamento di Virtual Desktop aggiunge Terrace, un bar sul tetto virtuale con vista su New York dove guardare uno schermo…",
-   "testo": "L’ultimo aggiornamento di Virtual Desktop aggiunge Terrace, un bar sul tetto virtuale con vista su New York dove guardare uno schermo. Secondo il creatore Guy Godin, l’app non ha più bisogno del workaround per il calo del frame rate su Quest 3 e 3S: Meta avrebbe risolto il problema di fondo il 23 novembre. La modifica non è stata verificata con misurazioni indipendenti e il suo effetto può variare tra…",
-   "link": "https://oculandiavr.it/n/virtual-desktop-aggiunge-81cc4",
-   "link_corto": "oculandiavr.it/n/virtual-desktop-aggiunge-81cc4",
-   "img": 4,
-   "img_v": "eeb638fe"
   }
  ]
 }
