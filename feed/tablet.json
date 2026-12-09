@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-09T05:42:19+0100",
- "aggiornato": "9 dic · 05:42",
+ "generato": "2026-12-09T19:50:03+0100",
+ "aggiornato": "9 dic · 19:50",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -191,6 +191,42 @@
  ],
  "news": [
   {
+   "id": "hellsplit-labyrinth-svel-57f0a",
+   "titolo": "Hellsplit: Labyrinth svela il gameplay nel trailer d’annuncio",
+   "data": "9 dic",
+   "cat": "Giochi",
+   "riga": "Hellsplit: Labyrinth, RPG d’azione dark fantasy e seguito di Hellsplit: Arena, ha presentato il trailer ufficiale d’annuncio al VR Games…",
+   "testo": "Hellsplit: Labyrinth, RPG d’azione dark fantasy e seguito di Hellsplit: Arena, ha presentato il trailer ufficiale d’annuncio al VR Games Showcase. Il gioco è previsto nel 2027 per Quest e PC VR. Il trailer mostra per la prima volta il gameplay effettivo. Si interpreta un guerriero che deve recuperare sette frammenti di un potente cristallo attraversando otto biomi distinti.",
+   "link": "https://oculandiavr.it/n/hellsplit-labyrinth-svel-57f0a",
+   "link_corto": "oculandiavr.it/n/hellsplit-labyrinth-svel-57f0a",
+   "img": 2,
+   "img_v": "df4094dd"
+  },
+  {
+   "id": "guardians-planetfall-arr-5802f",
+   "titolo": "Guardians Planetfall arriverà in Accesso anticipato l’11 febbraio 2027",
+   "data": "9 dic",
+   "cat": "Giochi",
+   "riga": "Guardians Planetfall arriverà su Quest e PC VR tramite Steam a febbraio. Annunciato durante il VR Games Showcase, il gioco ha un nuovo…",
+   "testo": "Guardians Planetfall arriverà su Quest e PC VR tramite Steam a febbraio. Annunciato durante il VR Games Showcase, il gioco ha un nuovo trailer di gameplay e uscirà in Accesso anticipato l’11 febbraio 2027. Fino a quattro giocatori possono fare squadra per affrontare missioni pericolose su pianeti e installazioni spaziali generati proceduralmente. Guardians Planetfall uscirà in Accesso anticipato su Quest 3/3S e…",
+   "link": "https://oculandiavr.it/n/guardians-planetfall-arr-5802f",
+   "link_corto": "oculandiavr.it/n/guardians-planetfall-arr-5802f",
+   "img": 9,
+   "img_v": "cdd9accc"
+  },
+  {
+   "id": "hide-the-corpse-25db0",
+   "titolo": "Hide The Corpse arriva su PC VR",
+   "data": "9 dic",
+   "cat": "Giochi",
+   "riga": "L’avventura comica sandbox Hide The Corpse è uscita su PC VR, dopo il lancio su Quest nel 2024 e su PlayStation VR2 nel 2025. Nel gioco…",
+   "testo": "L’avventura comica sandbox Hide The Corpse è uscita su PC VR, dopo il lancio su Quest nel 2024 e su PlayStation VR2 nel 2025. Nel gioco bisogna nascondere il corpo di pezza di Gus prima che ti trovi la polizia. Il gioco propone più mappe e scenari. Il suo sistema fisico rende Gus molto interattivo e difficile da spostare. Hide The Corpse è disponibile su PC VR, Quest e PS VR2.",
+   "link": "https://oculandiavr.it/n/hide-the-corpse-25db0",
+   "link_corto": "oculandiavr.it/n/hide-the-corpse-25db0",
+   "img": 10,
+   "img_v": "437f681d"
+  },
+  {
    "id": "ghosts-of-tabor-34a71",
    "titolo": "Ghosts of Tabor: Fury, spin-off PvP autonomo, arriva su Quest il 16 dicembre",
    "data": "8 dic",
@@ -273,42 +309,6 @@
    "link_corto": "oculandiavr.it/n/cyber-monday-offerte-6bf2c",
    "img": 1,
    "img_v": "68b90012"
-  },
-  {
-   "id": "dungeons-of-eternity-f53c8",
-   "titolo": "Dungeons of Eternity: possibili dungeon creati dai giocatori",
-   "data": "30 nov",
-   "cat": "Giochi",
-   "riga": "Ryan Rutherford, cofondatore di Othergate, ritiene che ci siano buone possibilità che i giocatori possano creare dungeon. Lo studio, però…",
-   "testo": "Ryan Rutherford, cofondatore di Othergate, ritiene che ci siano buone possibilità che i giocatori possano creare dungeon. Lo studio, però, non ha ancora annunciato la funzione né una data di uscita. I contenuti creati dagli utenti rientrano tra i piani del team per il prossimo anno, ma i dettagli sono ancora in fase di definizione. Othergate intende supportare Quest 2 il più a lungo possibile, pur riconoscendo che…",
-   "link": "https://oculandiavr.it/n/dungeons-of-eternity-f53c8",
-   "link_corto": "oculandiavr.it/n/dungeons-of-eternity-f53c8",
-   "img": 9,
-   "img_v": "5100d167"
-  },
-  {
-   "id": "inscryption-mod-vr-8b2d0",
-   "titolo": "Inscryption: una mod VR amatoriale porta il primo atto al tavolo",
-   "data": "30 nov",
-   "cat": "Giochi",
-   "riga": "Una mod VR amatoriale per PC porta i giocatori al tavolo di Inscryption, dove possono interagire manualmente con carte e oggetti nel primo…",
-   "testo": "Una mod VR amatoriale per PC porta i giocatori al tavolo di Inscryption, dove possono interagire manualmente con carte e oggetti nel primo atto e nella modalità Kaycee’s Mod. Non si tratta di un’edizione VR ufficiale. Per usare la mod servono la versione Windows del gioco originale, SteamVR e un visore PC VR compatibile. Stoniac afferma di aver sviluppato la mod su Steam Frame. Molte funzioni non sono ancora state…",
-   "link": "https://oculandiavr.it/n/inscryption-mod-vr-8b2d0",
-   "link_corto": "oculandiavr.it/n/inscryption-mod-vr-8b2d0",
-   "img": 2,
-   "img_v": "db040323"
-  },
-  {
-   "id": "dreamport-potrebbe-porta-8fa71",
-   "titolo": "Dreamport potrebbe portare giochi PC nella VR sociale dal 17 dicembre",
-   "data": "30 nov",
-   "cat": "Giochi",
-   "riga": "Somnium prevede di lanciare Dreamport il 17 dicembre. La funzione dovrebbe permettere ai creator di collegare giochi al suo mondo…",
-   "testo": "Somnium prevede di lanciare Dreamport il 17 dicembre. La funzione dovrebbe permettere ai creator di collegare giochi al suo mondo virtuale, con avatar e strumenti di comunicazione. Per giocare bisognerà possedere i giochi. Somnium afferma che le integrazioni useranno i file installati in locale e non copie ospitate sui suoi server. Non è detto che tutti i giochi funzionino. Prima di acquistare un titolo…",
-   "link": "https://oculandiavr.it/n/dreamport-potrebbe-porta-8fa71",
-   "link_corto": "oculandiavr.it/n/dreamport-potrebbe-porta-8fa71",
-   "img": 10,
-   "img_v": "f2bb75ba"
   }
  ]
 }
