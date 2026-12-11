@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-11T02:56:44+0100",
- "aggiornato": "11 dic · 02:56",
+ "generato": "2026-12-11T18:59:05+0100",
+ "aggiornato": "11 dic · 18:59",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -191,6 +191,42 @@
  ],
  "news": [
   {
+   "id": "cloverpit-vr-atteso-499c1",
+   "titolo": "CloverPit VR è atteso su Quest e PC VR all’inizio del 2027",
+   "data": "11 dic",
+   "cat": "Giochi",
+   "riga": "Panik Arcade e Future Friends Games hanno annunciato CloverPit VR, la versione in realtà virtuale del roguelite CloverPit, in arrivo su…",
+   "testo": "Panik Arcade e Future Friends Games hanno annunciato CloverPit VR, la versione in realtà virtuale del roguelite CloverPit, in arrivo su Quest e PC VR tramite Steam all’inizio del 2027. Annunciato durante l’UploadVR Games Showcase, CloverPit VR è un simulatore di debiti senza fine. Il giocatore è intrappolato in una cella arrugginita con una slot machine e un bancomat. Alla fine di ogni turno, il giocatore deve…",
+   "link": "https://oculandiavr.it/n/cloverpit-vr-atteso-499c1",
+   "link_corto": "oculandiavr.it/n/cloverpit-vr-atteso-499c1",
+   "img": 4,
+   "img_v": "5bb27420"
+  },
+  {
+   "id": "loop-one-done-7c263",
+   "titolo": "Loop One: Done esce dall’Accesso anticipato e aggiunge la produzione di chip in VR",
+   "data": "11 dic",
+   "cat": "Software",
+   "riga": "Loop One: Done è uscito dall’Accesso anticipato: il gioco trasforma la stanza in un’area di produzione. Con l’ultimo aggiornamento, i…",
+   "testo": "Loop One: Done è uscito dall’Accesso anticipato: il gioco trasforma la stanza in un’area di produzione. Con l’ultimo aggiornamento, i giocatori possono lavorare la silice lungo una catena di produzione di chip e costruire server per una torre. La fabbrica può essere allestita in realtà virtuale oppure integrata nell’ambiente reale tramite la realtà mista. Le note dello sviluppatore dell’8 dicembre descrivono il…",
+   "link": "https://oculandiavr.it/n/loop-one-done-7c263",
+   "link_corto": "oculandiavr.it/n/loop-one-done-7c263",
+   "img": 5,
+   "img_v": "2bb81bfd"
+  },
+  {
+   "id": "ronin-1999-gioco-e65a4",
+   "titolo": "Ronin 1999, gioco VR di parkour e samurai, arriva su Quest a gennaio",
+   "data": "11 dic",
+   "cat": "Giochi",
+   "riga": "Il trailer di presentazione offre un primo sguardo a Ronin 1999, un gioco d’azione VR a tema samurai noir in arrivo su Quest a gennaio…",
+   "testo": "Il trailer di presentazione offre un primo sguardo a Ronin 1999, un gioco d’azione VR a tema samurai noir in arrivo su Quest a gennaio. Presentato per la prima volta all’UploadVR Showcase, è un gioco d’azione noir in bianco e nero in cui si salta tra i tetti e si affrontano demoni giapponesi. Gli attacchi concatenati permettono di restare in aria: se si smette di combattere, si cade. Il gioco è stato annunciato per…",
+   "link": "https://oculandiavr.it/n/ronin-1999-gioco-e65a4",
+   "link_corto": "oculandiavr.it/n/ronin-1999-gioco-e65a4",
+   "img": 7,
+   "img_v": "23c1efd7"
+  },
+  {
    "id": "synth-riders-pack-f8ca8",
    "titolo": "Synth Riders: pack Coldplay con una nuova esperienza visiva",
    "data": "10 dic",
@@ -273,42 +309,6 @@
    "link_corto": "oculandiavr.it/n/ghosts-of-tabor-34a71",
    "img": 3,
    "img_v": "1490a294"
-  },
-  {
-   "id": "steamvr-2-19-677ed",
-   "titolo": "SteamVR 2.19 migliora lo streaming VR e aggiunge il chroma key",
-   "data": "8 dic",
-   "cat": "Software",
-   "riga": "Valve ha migliorato SteamVR e Steam Link: lo streaming offre una qualità visiva superiore e il chroma key permette di vedere l’ambiente…",
-   "testo": "Valve ha migliorato SteamVR e Steam Link: lo streaming offre una qualità visiva superiore e il chroma key permette di vedere l’ambiente reale attraverso le fotocamere del visore. Con SteamVR 2.19, Valve aumenta la risoluzione di rendering predefinita consigliata per le applicazioni PC VR trasmesse in streaming: la scala di rendering è 1,5, con una risoluzione pari a 1,4 volte quella del pannello del visore. Valve…",
-   "link": "https://oculandiavr.it/n/steamvr-2-19-677ed",
-   "link_corto": "oculandiavr.it/n/steamvr-2-19-677ed",
-   "img": 4,
-   "img_v": "d228b883"
-  },
-  {
-   "id": "drifters-blackout-crew-4ca68",
-   "titolo": "Drifters: Blackout Crew arriva in Accesso anticipato il 14 gennaio",
-   "data": "7 dic",
-   "cat": "Giochi",
-   "riga": "In Drifters: Blackout Crew, fino a quattro giocatori lasciano la nave madre per sottrarre energia a un tempio alieno e riportarla a bordo…",
-   "testo": "In Drifters: Blackout Crew, fino a quattro giocatori lasciano la nave madre per sottrarre energia a un tempio alieno e riportarla a bordo. Salmi Games ha fissato al 14 gennaio 2027 il lancio in Accesso anticipato dello sparatutto a estrazione VR su Quest e SteamVR. Il 4 dicembre lo studio ha annunciato un playtest pubblico su Steam articolato in due weekend; il primo è iniziato venerdì scorso. Se muori durante una…",
-   "link": "https://oculandiavr.it/n/drifters-blackout-crew-4ca68",
-   "link_corto": "oculandiavr.it/n/drifters-blackout-crew-4ca68",
-   "img": 5,
-   "img_v": "8858da70"
-  },
-  {
-   "id": "quest-2-2026-5948b",
-   "titolo": "Quest 2 nel 2026: conviene sotto i 100 $ per giocare in VR?",
-   "data": "3 dic",
-   "cat": "Hardware",
-   "riga": "Road to VR consiglia Quest 2 con almeno 128 GB, se si trova a meno di 100 $. Secondo la fonte, nel 2026 Quest 2 può ancora eseguire il 99%…",
-   "testo": "Road to VR consiglia Quest 2 con almeno 128 GB, se si trova a meno di 100 $. Secondo la fonte, nel 2026 Quest 2 può ancora eseguire il 99% dei contenuti della libreria Quest. Anche se è fuori produzione, Meta continuerà ad aggiornare Quest 2 fino all’inizio del 2027. Se Quest 2 non si trova sotto i 100 $, la fonte consiglia di acquistare Quest 3S o Quest 3.",
-   "link": "https://oculandiavr.it/n/quest-2-2026-5948b",
-   "link_corto": "oculandiavr.it/n/quest-2-2026-5948b",
-   "img": 7,
-   "img_v": "244c4a8c"
   }
  ]
 }
