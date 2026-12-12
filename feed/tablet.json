@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generato": "2026-12-11T18:59:05+0100",
- "aggiornato": "11 dic · 18:59",
+ "generato": "2026-12-12T10:24:47+0100",
+ "aggiornato": "12 dic · 10:24",
  "img_base": "https://xcapsa.github.io/oculandia-tablet/feed/img/",
  "caselle": {
   "eventi": 12,
@@ -39,21 +39,6 @@
    "img_v": "2932aff5"
   },
   {
-   "id": "aspettando-doomsday-doctor-strange-20261211",
-   "titolo": "Doctor Strange nel Multiverso della follia",
-   "quando": "ven 11 dic · 20:45",
-   "giorno": "2026-12-11",
-   "ora": "20:45",
-   "tipo": "Film",
-   "dove": "Bigscreen",
-   "testo": "",
-   "in_corso": true,
-   "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-doctor-strange-20261211",
-   "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-doctor-strange-20261211",
-   "img": 12,
-   "img_v": "48f0fc99"
-  },
-  {
    "id": "aspettando-doomsday-thunderbolts-20261212",
    "titolo": "Thunderbolts*",
    "quando": "sab 12 dic · 20:45",
@@ -62,7 +47,7 @@
    "tipo": "Film",
    "dove": "Bigscreen",
    "testo": "",
-   "in_corso": false,
+   "in_corso": true,
    "link": "https://oculandiavr.it/evento?id=aspettando-doomsday-thunderbolts-20261212",
    "link_corto": "oculandiavr.it/evento?id=aspettando-doomsday-thunderbolts-20261212",
    "img": 10,
@@ -159,6 +144,21 @@
    "img_v": "c3d9b657"
   },
   {
+   "id": "series-9a6988cc-2a5c-4f9c-8bd7-cd3c58ef6870-20261221",
+   "titolo": "Anime Night",
+   "quando": "lun 21 dic · 21:00",
+   "giorno": "2026-12-21",
+   "ora": "21:00",
+   "tipo": "Film",
+   "dove": "Bigscreen",
+   "testo": "IL LUNEDÌ SERA HA UN NUOVO LIVELLO! Preparate i visori, accendete gli schermi e unitevi alla ciurma! Ogni lunedì dalle 21:00 su Bigscreen nella stanza Oculandia, ci viviamo un'altra grande sfida insieme con i migliori anime del momento…",
+   "in_corso": false,
+   "link": "https://oculandiavr.it/events?tipo=film",
+   "link_corto": "oculandiavr.it/events?tipo=film",
+   "img": 12,
+   "img_v": "c709ef7b"
+  },
+  {
    "id": "atlasgate-contractors-2027-01",
    "titolo": "Contractors",
    "quando": "lun 18 gen – 31 gen",
@@ -190,6 +190,30 @@
   }
  ],
  "news": [
+  {
+   "id": "steamvr-2-19-9cada",
+   "titolo": "SteamVR 2.19.7 corregge problemi con overlay e visori",
+   "data": "12 dic",
+   "cat": "Hardware",
+   "riga": "Corretta la dissolvenza della dashboard e degli overlay con PICO Connect. Risolti gravi problemi visivi sui visori Somnium VR1. Risolti…",
+   "testo": "Corretta la dissolvenza della dashboard e degli overlay con PICO Connect. Risolti gravi problemi visivi sui visori Somnium VR1. Risolti alcuni casi in cui gli overlay non venivano visualizzati correttamente. Risolti gli arresti anomali con WayVR, OpenVRDesktopViewer e altri strumenti per overlay su Linux.",
+   "link": "https://oculandiavr.it/n/steamvr-2-19-9cada",
+   "link_corto": "oculandiavr.it/n/steamvr-2-19-9cada",
+   "img": 3,
+   "img_v": "1ea4ffcc"
+  },
+  {
+   "id": "havenfall-isles-demo-500bb",
+   "titolo": "Havenfall Isles: demo gratuita prima dell’Early Access del 14 gennaio",
+   "data": "11 dic",
+   "cat": "Mercato",
+   "riga": "Chi ha un visore Quest può provare gratis una parte di Havenfall Isles, un’avventura agricola in VR ambientata su isole galleggianti. La…",
+   "testo": "Chi ha un visore Quest può provare gratis una parte di Havenfall Isles, un’avventura agricola in VR ambientata su isole galleggianti. La demo è disponibile da ora. L’uscita in Early Access è prevista per il 14 gennaio 2027. UploadVR riferisce che l’Early Access è previsto su Quest 3 e 3S. I contenuti del gioco completo potrebbero ancora cambiare. L’annuncio non indica il prezzo del gioco completo.",
+   "link": "https://oculandiavr.it/n/havenfall-isles-demo-500bb",
+   "link_corto": "oculandiavr.it/n/havenfall-isles-demo-500bb",
+   "img": 10,
+   "img_v": "f559087e"
+  },
   {
    "id": "cloverpit-vr-atteso-499c1",
    "titolo": "CloverPit VR è atteso su Quest e PC VR all’inizio del 2027",
@@ -285,30 +309,6 @@
    "link_corto": "oculandiavr.it/n/guardians-planetfall-arr-5802f",
    "img": 9,
    "img_v": "cdd9accc"
-  },
-  {
-   "id": "hide-the-corpse-25db0",
-   "titolo": "Hide The Corpse arriva su PC VR",
-   "data": "9 dic",
-   "cat": "Giochi",
-   "riga": "L’avventura comica sandbox Hide The Corpse è uscita su PC VR, dopo il lancio su Quest nel 2024 e su PlayStation VR2 nel 2025. Nel gioco…",
-   "testo": "L’avventura comica sandbox Hide The Corpse è uscita su PC VR, dopo il lancio su Quest nel 2024 e su PlayStation VR2 nel 2025. Nel gioco bisogna nascondere il corpo di pezza di Gus prima che ti trovi la polizia. Il gioco propone più mappe e scenari. Il suo sistema fisico rende Gus molto interattivo e difficile da spostare. Hide The Corpse è disponibile su PC VR, Quest e PS VR2.",
-   "link": "https://oculandiavr.it/n/hide-the-corpse-25db0",
-   "link_corto": "oculandiavr.it/n/hide-the-corpse-25db0",
-   "img": 10,
-   "img_v": "437f681d"
-  },
-  {
-   "id": "ghosts-of-tabor-34a71",
-   "titolo": "Ghosts of Tabor: Fury, spin-off PvP autonomo, arriva su Quest il 16 dicembre",
-   "data": "8 dic",
-   "cat": "Mercato",
-   "riga": "Ghosts of Tabor: Fury è uno spin-off PvP autonomo di Ghosts of Tabor e arriverà su Quest il 16 dicembre. Include modalità a squadre…",
-   "testo": "Ghosts of Tabor: Fury è uno spin-off PvP autonomo di Ghosts of Tabor e arriverà su Quest il 16 dicembre. Include modalità a squadre, deathmatch, disinnesco di bombe e tutti contro tutti. Il gioco sarà gratuito e abbina le sparatorie e le meccaniche di Ghosts of Tabor a modalità multigiocatore. Al lancio sarà disponibile un pass battaglia opzionale, che permetterà di ottenere oggetti cosmetici sbloccabili in…",
-   "link": "https://oculandiavr.it/n/ghosts-of-tabor-34a71",
-   "link_corto": "oculandiavr.it/n/ghosts-of-tabor-34a71",
-   "img": 3,
-   "img_v": "1490a294"
   }
  ]
 }
